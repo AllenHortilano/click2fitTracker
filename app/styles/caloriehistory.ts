@@ -1,0 +1,345 @@
+import { StyleSheet } from 'react-native';
+
+export const styles = StyleSheet.create({
+    mainContainer: {
+        flex: 1,
+        backgroundColor: '#f8fafc',
+    },
+    container: {
+        paddingTop: 70,
+        paddingBottom: 24,
+        paddingHorizontal: 16,
+    },
+    headerContainer: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        justifyContent: 'center',
+        marginBottom: 24,
+        position: 'relative',
+    },
+    headerTitle: {
+        fontSize: 28,
+        fontWeight: '700',
+        color: '#1e293b',
+        textAlign: 'center',
+    },
+    backButton: {
+        position: 'absolute',
+        left: 0,
+        padding: 10,
+        borderRadius: 20,
+        backgroundColor: 'transparent',
+    },
+    periodSelector: {
+        flexDirection: 'row',
+        backgroundColor: '#e2e8f0',
+        borderRadius: 24,
+        padding: 4,
+        marginBottom: 24,
+        shadowColor: '#000',
+        shadowOffset: { width: 0, height: 1 },
+        shadowOpacity: 0.05,
+        shadowRadius: 2,
+        elevation: 1,
+    },
+    periodButton: {
+        flex: 1,
+        alignItems: 'center',
+        paddingVertical: 12,
+        paddingHorizontal: 16,
+        borderRadius: 20,
+    },
+    periodButtonActive: {
+        backgroundColor: '#ffffff',
+        shadowColor: '#000',
+        shadowOffset: { width: 0, height: 2 },
+        shadowOpacity: 0.1,
+        shadowRadius: 4,
+        elevation: 3,
+    },
+    periodButtonActiveDark: {
+        backgroundColor: '#475569',
+        shadowColor: '#000',
+        shadowOffset: { width: 0, height: 2 },
+        shadowOpacity: 0.2,
+        shadowRadius: 4,
+        elevation: 3,
+    },
+    periodButtonText: {
+        fontSize: 16,
+        fontWeight: '600',
+        color: '#64748b',
+    },
+    periodButtonTextActive: {
+        color: '#1e293b',
+        fontWeight: '700',
+    },
+    periodButtonTextActiveDark: {
+        color: '#e2e8f0',
+        fontWeight: '700',
+    },
+    sectionCard: {
+        backgroundColor: '#ffffff',
+        borderRadius: 16,
+        padding: 20,
+        marginBottom: 24,
+        shadowColor: '#000',
+        shadowOffset: { width: 0, height: 2 },
+        shadowOpacity: 0.05,
+        shadowRadius: 8,
+        elevation: 2,
+    },
+    sectionTitle: {
+        fontSize: 20,
+        fontWeight: '700',
+        color: '#1e293b',
+        marginBottom: 16,
+        letterSpacing: 0.5,
+    },
+    chartContainer: {
+        alignItems: 'center',
+        marginVertical: 8,
+    },
+    chartTitle: {
+        fontSize: 18,
+        fontWeight: '600',
+        color: '#475569',
+        marginBottom: 12,
+        textAlign: 'center',
+    },
+    summaryGrid: {
+        flexDirection: 'row',
+        flexWrap: 'wrap',
+        justifyContent: 'space-between',
+        marginBottom: 16,
+    },
+    summaryItem: {
+        width: '48%',
+        marginBottom: 16,
+        alignItems: 'flex-start',
+        paddingVertical: 8,
+    },
+    summaryValue: {
+        fontSize: 24,
+        fontWeight: '700',
+        color: '#3b82f6',
+        letterSpacing: -0.5,
+    },
+    summaryLabel: {
+        fontSize: 14,
+        fontWeight: '500',
+        color: '#64748b',
+        marginTop: 4,
+        lineHeight: 18,
+    },
+    goalProgress: {
+        marginTop: 12,
+    },
+    goalProgressText: {
+        fontSize: 20,
+        fontWeight: '600',
+        color: '#475569',
+        marginBottom: 8,
+    },
+    progressBar: {
+        height: 8,
+        borderRadius: 4,
+        backgroundColor: '#e2e8f0',
+        overflow: 'hidden',
+    },
+    progressFill: {
+        height: '100%',
+        borderRadius: 4,
+        minWidth: 4,
+    },
+    weightProgressContainer: {
+        marginTop: 16,
+        padding: 16,
+        backgroundColor: '#f8fafc',
+        borderRadius: 12,
+    },
+    noDataContainer: {
+        alignItems: 'center',
+        paddingVertical: 40,
+        paddingHorizontal: 20,
+    },
+    noDataText: {
+        marginTop: 16,
+        fontSize: 16,
+        color: '#64748b',
+        textAlign: 'center',
+        lineHeight: 24,
+        maxWidth: 280,
+    },
+    dateHeader: {
+        fontSize: 16,
+        fontWeight: '600',
+        color: '#475569',
+        marginTop: 16,
+        marginBottom: 8,
+        paddingBottom: 4,
+        borderBottomWidth: 1,
+        borderBottomColor: '#f1f5f9',
+    },
+    mealItemContainer: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        justifyContent: 'space-between',
+        paddingVertical: 16,
+        paddingHorizontal: 4,
+        borderBottomWidth: 1,
+        borderBottomColor: '#e2e8f0',
+        marginBottom: 4,
+    },
+    mealItemDetails: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        flex: 1,
+        marginRight: 12,
+    },
+    mealItemIcon: {
+        width: 36,
+        height: 36,
+        alignItems: 'center',
+        justifyContent: 'center',
+        borderRadius: 18,
+        backgroundColor: '#f1f5f9',
+        marginRight: 12,
+    },
+    mealItemInfo: {
+        flex: 1,
+        minWidth: 0,
+    },
+    mealItemName: {
+        fontSize: 16,
+        fontWeight: '600',
+        color: '#1e293b',
+        marginBottom: 2,
+    },
+    mealItemMeta: {
+        fontSize: 14,
+        color: '#64748b',
+        marginTop: 2,
+    },
+    mealItemCalories: {
+        fontSize: 16,
+        fontWeight: '700',
+        color: '#3b82f6',
+        textAlign: 'right',
+        minWidth: 80,
+    },
+    // Loading state styles
+    loadingContainer: {
+        flex: 1,
+        justifyContent: 'center',
+        alignItems: 'center',
+        paddingHorizontal: 20,
+    },
+    loadingText: {
+        marginTop: 12,
+        fontSize: 14,
+        color: '#64748b',
+        textAlign: 'center',
+    },
+    // Enhanced dark mode support
+    darkContainer: {
+        backgroundColor: '#0f172a',
+    },
+    darkCard: {
+        backgroundColor: '#1e293b',
+        borderColor: '#334155',
+        borderWidth: 1,
+    },
+    darkText: {
+        color: '#e2e8f0',
+    },
+    darkSubText: {
+        color: '#94a3b8',
+    },
+    darkAccent: {
+        color: '#60a5fa',
+    },
+    // Chart specific styles
+    chartWrapper: {
+        alignItems: 'center',
+        marginVertical: 8,
+        paddingHorizontal: 8,
+    },
+    chartLegend: {
+        flexDirection: 'row',
+        justifyContent: 'center',
+        marginTop: 8,
+        paddingTop: 8,
+        borderTopWidth: 1,
+        borderTopColor: '#e2e8f0',
+    },
+    legendItem: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        marginHorizontal: 12,
+    },
+    legendDot: {
+        width: 8,
+        height: 8,
+        borderRadius: 4,
+        marginRight: 6,
+    },
+    legendText: {
+        fontSize: 12,
+        fontWeight: '500',
+        color: '#64748b',
+    },
+    
+});
+
+export const chartConfig = (isDarkMode: boolean) => ({
+    backgroundColor: 'transparent',
+    backgroundGradientFrom: isDarkMode ? '#1e293b' : '#ffffff',
+    backgroundGradientTo: isDarkMode ? '#1e293b' : '#ffffff',
+    decimalPlaces: 0,
+    color: (opacity = 1) => isDarkMode ? `rgba(226, 232, 240, ${opacity})` : `rgba(30, 41, 59, ${opacity})`,
+    labelColor: (opacity = 1) => isDarkMode ? `rgba(148, 163, 184, ${opacity})` : `rgba(100, 116, 139, ${opacity})`,
+    style: {
+        borderRadius: 12,
+    },
+    propsForDots: {
+        r: '4',
+        strokeWidth: '2',
+        stroke: isDarkMode ? '#60a5fa' : '#3b82f6',
+        fill: isDarkMode ? '#60a5fa' : '#3b82f6',
+    },
+    propsForBackgroundLines: {
+        strokeDasharray: '',
+        stroke: isDarkMode ? '#334155' : '#e2e8f0',
+        strokeWidth: 1,
+    },
+    barPercentage: 0.8,
+    fillShadowGradient: isDarkMode ? '#60a5fa' : '#3b82f6',
+    fillShadowGradientOpacity: 0.1,
+});
+
+export const calorieChartConfig = (isDarkMode: boolean) => ({
+    backgroundColor: 'transparent',
+    backgroundGradientFrom: isDarkMode ? '#1e293b' : '#ffffff',
+    backgroundGradientTo: isDarkMode ? '#1e293b' : '#ffffff',
+    decimalPlaces: 0,
+    color: (opacity = 1) => isDarkMode ? `rgba(226, 232, 240, ${opacity})` : `rgba(30, 41, 59, ${opacity})`,
+    labelColor: (opacity = 1) => isDarkMode ? `rgba(148, 163, 184, ${opacity})` : `rgba(100, 116, 139, ${opacity})`,
+    style: {
+        borderRadius: 12,
+    },
+    propsForBackgroundLines: {
+        strokeDasharray: '',
+        stroke: isDarkMode ? '#334155' : '#e2e8f0',
+        strokeWidth: 1,
+    },
+    propsForDots: {
+        r: '3',
+        strokeWidth: '2',
+        stroke: isDarkMode ? '#60a5fa' : '#3b82f6',
+        fill: isDarkMode ? '#60a5fa' : '#3b82f6',
+    },
+    fillShadowGradient: isDarkMode ? '#60a5fa' : '#3b82f6',
+    fillShadowGradientOpacity: 0.1,
+
+});
